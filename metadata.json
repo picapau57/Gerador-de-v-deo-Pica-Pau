@@ -1,0 +1,6 @@
+{
+  "name": "Gerador de Vídeos Pica-Pau",
+  "description": "Um estúdio criativo para produzir pequenos vídeos narrados com IA, trilha sonora, efeitos e legendas dinâmicas.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
